@@ -1,0 +1,28 @@
+{
+  "name": "Auto vlog maker",
+  "short_name": "Vlog maker",
+  "description": "Turn your photos and clips into a vlog for Reels, Shorts and YouTube.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#121016",
+  "theme_color": "#121016",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-180.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
