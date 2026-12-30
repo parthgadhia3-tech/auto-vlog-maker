@@ -1059,7 +1059,7 @@ $("subBtn").onclick = async () => {
     msg.textContent = "Subtitles added. Check the words below and fix any the model got wrong.";
     renderSubList(); rebuild();
   } catch (e) {
-    msg.textContent = IN_CLAUDE ? "Subtitles can't run inside Claude, because the speech model has to download from the internet. They work in the standalone app version." : "Couldn't make subtitles: " + (e?.message || e) + ". Check your internet connection for the first download.";
+    msg.textContent = IN_CLAUDE ? "Subtitles can't run inside Claude, because the speech model has to download from the internet. They work in the app version at auto-vlog-maker.vercel.app." : "Couldn't make subtitles: " + (e?.message || e) + ". Check your internet connection for the first download.";
   }
   finally { $("subBtn").disabled = false; }
 };
